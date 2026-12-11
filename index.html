@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UC CMP V3 TCF - Consent or Pay Demo</title>
+    <title>Consent or Pay Demo - Usercentrics TCF CMP</title>
 
     <script type="application/javascript">
 
@@ -40,27 +40,6 @@
       });
     </script>
 
-    <!-- Google Analytics -->
-    <script type="text/plain" data-usercentrics="Google Analytics">
-    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-    })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-    ga('create', 'UA-183442640-1', 'auto');
-    ga('send', 'pageview');
-    </script>
-    <!-- End Google Analytics -->
-    <!-- Google Tag Manager -->
-    <script type="text/plain" data-usercentrics="Google Tag Manager">
-(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-TB6B82X2');</script>
-    <!-- End Google Tag Manager -->
     <style>
         body { font-family: Arial, Helvetica, sans-serif; max-width: 700px; margin: 40px auto; color: #222; line-height: 1.5; }
         nav a { margin-right: 12px; }
@@ -92,18 +71,17 @@
         <button id="unsubscribe-btn" onclick="ucDemoUnsubscribe()">Unsubscribe (demo)</button>
     </div>
 
-    <h1>UC Daily</h1>
+    <h1>Consent or Pay Demo - Usercentrics TCF CMP</h1>
     <article>
-        <h2>Publishers Brace for New Consent Rules</h2>
-        <p>Regulators across Europe are tightening the screws on how websites collect and use visitor data. For publishers relying on ad revenue, that means rethinking how consent is captured, without tanking the user experience.</p>
-        <p>This page is a working demo of Usercentrics' Consent or Pay: visitors can either consent to data processing, or subscribe to remove the banner entirely. Try clicking "Subscribe (demo)" below to see the banner disappear, or use the login link to simulate a returning subscriber.</p>
+        <h2>Showcasing Consent or Pay functionality</h2>
+        <p>Consent or Pay integration options like subscription handling and combining it with a login page are outlined.</p>
     </article>
 
     <h3>UC TCF Embed</h3>
-    <a href="#" onClick="window.__ucCmp.showSecondLayer()">Privacy Settings</a>
+    <p>Embeddings can be used for privacy policies or similar.</p>
     <div class="uc-embed-tcf" uc-embed-type="vendors" uc-embed-show-toggle="true" style="width: 100%; max-width: 600px;"></div>
 
-    <h3>UC Matrix Embed</h3>
+    <h3>Test Ad</h3>
     <div class="uc-embed-tracker" uc-embed-type="matrix" style="width: 100%;"></div>
 
     <div id="test-ad-container" style="width: 300px; height: 250px; border: 1px solid #ccc;">
@@ -115,6 +93,7 @@
     <footer>
         <img src="https://usercentrics.com/wp-content/uploads/2020/04/190208-UCS-Logo-800px.png" alt="uc-logo" height="20">
         <p>Demo page for Consent or Pay. Subscriber state is stored locally in this browser only.</p>
+        <a href="#" onClick="window.__ucCmp.showSecondLayer()">Privacy Settings</a>
     </footer>
 
     <script>
