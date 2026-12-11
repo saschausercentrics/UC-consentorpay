@@ -105,12 +105,12 @@
     }
     function ucDemoSubscribe() {
         localStorage.setItem('uc_demo_subscriber', 'true');
-        window.__ucCmp.denyAllConsents()
+        window.__ucCmp.denyAllConsents();
         location.reload();
     }
     function ucDemoUnsubscribe() {
         localStorage.setItem('uc_demo_subscriber', 'false');
-        if (UC_UI.areAllConsentsAccepted()) { console.log("all accepted"); } else { UC_UI.showFirstLayer(); }
+        location.reload();
     }
 
     function renderConsentStatus() {
