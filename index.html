@@ -110,7 +110,7 @@
     }
     function ucDemoUnsubscribe() {
         localStorage.setItem('uc_demo_subscriber', 'false');
-        window.__ucCmp.clearUserSession()
+        UC_UI.areAllConsentsAccepted() ? console.log("all accepted"); : UC_UI.showFirstLayer();
         location.reload();
     }
 
