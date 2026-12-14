@@ -55,6 +55,12 @@
         button { background: #00A3FF; color: #131416; border: 1px solid #00A3FF; border-radius: 6px; padding: 10px 20px; font-weight: 600; transition: background-color .2s, border-color .2s; }
         button:hover, button:focus { background: #33B5FF; border-color: #33B5FF; }
         .footer-logo { display: block; height: 16px; width: auto; margin-bottom: 8px; }
+        html { overflow-x: hidden; }
+        nav { background: #E5F4FF; margin: -40px calc(50% - 50vw) 32px; padding: 16px calc(50vw - 50%); }
+        nav a { color: #131416; text-decoration: none; margin-right: 32px; font-size: 16px; transition: color .2s; }
+        nav a:hover, nav a:focus { color: #0A84E0; text-decoration: none; }
+        #unsubscribe-btn { background: transparent; color: #131416; border-color: #00A3FF; }
+        #unsubscribe-btn:hover, #unsubscribe-btn:focus { background: #E3F2FD; border-color: #00A3FF; }
     </style>
 </head>
 <body>
@@ -64,8 +70,8 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <nav>
-        <a href="index.html">Home</a> |
-        <a href="login.html">Login</a> |
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
         <a href="subscribe.html">Subscribe</a>
     </nav>
 
