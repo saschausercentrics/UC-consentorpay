@@ -49,6 +49,12 @@
         button { padding: 10px 16px; margin-right: 10px; cursor: pointer; font-size: 14px; }
         .uc-embed-tcf, .uc-embed-tracker { margin-top: 24px; }
         footer { margin-top: 40px; font-size: 12px; color: #888; }
+        /* Usercentrics-aligned styling */
+        a { color: #0070E0; text-decoration: none; }
+        a:hover, a:focus { text-decoration: underline; }
+        button { background: #00A3FF; color: #131416; border: 1px solid #00A3FF; border-radius: 6px; padding: 10px 20px; font-weight: 600; transition: background-color .2s, border-color .2s; }
+        button:hover, button:focus { background: #33B5FF; border-color: #33B5FF; }
+        .footer-logo { display: block; height: 16px; width: auto; margin-bottom: 8px; }
     </style>
 </head>
 <body>
@@ -89,7 +95,7 @@
     </div>
 
     <footer>
-        <img src="https://usercentrics.com/wp-content/uploads/2020/04/190208-UCS-Logo-800px.png" alt="uc-logo" height="20">
+        <img src="usercentrics-logo.png" alt="Usercentrics" class="footer-logo">
         <p>Demo page for Consent or Pay. Subscriber state is stored locally in this browser only.</p>
         <p><a href="#" onClick="window.__ucCmp.showSecondLayer()">Privacy Settings</a></p>
     </footer>
