@@ -15,6 +15,13 @@
         input { display:block; width: 100%; padding: 8px; margin-bottom: 12px; box-sizing: border-box; }
         button { padding: 10px 16px; cursor: pointer; width: 100%; }
         .note { font-size: 12px; color: #888; margin-top: 16px; }
+        /* Usercentrics-aligned styling */
+        a { color: #0070E0; text-decoration: none; }
+        a:hover, a:focus { text-decoration: underline; }
+        button { background: #00A3FF; color: #131416; border: 1px solid #00A3FF; border-radius: 6px; padding: 10px 20px; font-weight: 600; transition: background-color .2s, border-color .2s; }
+        button:hover, button:focus { background: #33B5FF; border-color: #33B5FF; }
+        footer { margin-top: 40px; font-size: 12px; color: #888; }
+        .footer-logo { display: block; height: 16px; width: auto; margin-bottom: 8px; }
     </style>
 </head>
 <body>
@@ -34,6 +41,10 @@
     </form>
 
     <p class="note">This page should be added to the CMP's "Exclude pages" list so the banner never shows here.</p>
+
+    <footer>
+        <img src="usercentrics-logo.png" alt="Usercentrics" class="footer-logo">
+    </footer>
 
     <script>
     function ucDemoLogin(e) {
